@@ -1,0 +1,47 @@
+{
+ "bora-bora": {
+  "empreinte": "ad6827d8c91ec294",
+  "majReelle": "2026-12-12T13:01:11.855Z",
+  "republications": 1
+ },
+ "tahiti": {
+  "empreinte": "d0fee3b41a7c3ee6",
+  "majReelle": "2026-12-12T13:01:13.356Z",
+  "republications": 1
+ },
+ "moorea": {
+  "empreinte": "472a5766cc096b2a",
+  "majReelle": "2026-12-12T13:01:14.424Z",
+  "republications": 1
+ },
+ "raiatea": {
+  "empreinte": "422aa463b7cf5a0c",
+  "majReelle": "2026-12-12T13:01:15.486Z",
+  "republications": 1
+ },
+ "rangiroa": {
+  "empreinte": "a336be369682eddf",
+  "majReelle": "2026-12-12T13:01:16.988Z",
+  "republications": 1
+ },
+ "fakarava": {
+  "empreinte": "bc96deddec037d8a",
+  "majReelle": "2026-12-12T13:01:18.050Z",
+  "republications": 1
+ },
+ "nuku-hiva": {
+  "empreinte": "f11962e81aa8b60a",
+  "majReelle": "2026-12-12T13:01:19.113Z",
+  "republications": 1
+ },
+ "tubuai": {
+  "empreinte": "e801999aa2b9b2f8",
+  "majReelle": "2026-12-12T13:01:19.734Z",
+  "republications": 1
+ },
+ "gambier": {
+  "empreinte": "d0a024a916c5da53",
+  "majReelle": "2026-12-12T13:01:20.794Z",
+  "republications": 1
+ }
+}
